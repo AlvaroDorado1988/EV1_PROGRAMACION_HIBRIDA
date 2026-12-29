@@ -1,0 +1,7 @@
+{
+  "name": "EV1_PROGRAMACION_HIBRIDA",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
