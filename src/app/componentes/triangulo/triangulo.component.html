@@ -1,0 +1,17 @@
+<ion-card>
+  <div class="ingresoValores">
+    <ion-input type="number" placeholder="Escribe el valor del lado A" (ionInput)="guardarLadoA($event)"></ion-input>
+    <ion-input type="number" placeholder="Escribe el valor del lado B" (ionInput)="guardarLadoB($event)"></ion-input>
+    <ion-input type="number" placeholder="Escribe el valor del lado C" (ionInput)="guardarLadoC($event)"></ion-input>
+    <ion-button (click)="mostrarValorTriangulo()">Calcular</ion-button>
+  </div>
+
+  <div>
+    <p *ngIf = 'perimetroTriangulo !== null'>
+        El perímetro del triángulo escaleno es: {{perimetroTriangulo | number:'1.0-1'}}
+    </p>
+  </div>
+
+  <ion-img src="assets/triangulo_escaleno.jpeg"></ion-img>
+</ion-card>
+

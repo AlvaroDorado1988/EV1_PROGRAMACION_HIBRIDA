@@ -1,27 +1,27 @@
-#container {
-  text-align: center;
-
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 50%;
-  transform: translateY(-50%);
+.headerMenu {
+  display: flex;
+  flex-direction: row;
+  align-items: end;
+  padding-inline: 5%;
 }
 
-#container strong {
-  font-size: 20px;
-  line-height: 26px;
+h2 {
+  color: rgb(139, 133, 133);
 }
 
-#container p {
-  font-size: 16px;
-  line-height: 22px;
-
-  color: #8c8c8c;
-
-  margin: 0;
+.select {
+  display: flex;
+  flex-direction: row;
+  margin-left: auto;
+  align-items: center;
+  color: rgb(139, 133, 133);
 }
 
-#container a {
-  text-decoration: none;
+ion-select {
+  width: auto;
+  --highlight-color-focused: none;
+}
+
+ion-select::part(icon) {
+  color: rgb(139, 133, 133);
 }

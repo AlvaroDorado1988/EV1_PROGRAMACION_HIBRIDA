@@ -1,0 +1,18 @@
+<ion-card>
+
+  <div class="ingresoValores">
+    <ion-input type="number" placeholder="Escribe el radio" (ionInput)="guardarValorCirculo($event)"></ion-input>
+    <ion-button (click)="mostrarValorCirculo()">Calcular</ion-button>
+  </div>
+
+  <div>
+    <p *ngIf = 'perimetroCirculo !== null'>
+        El perímetro del círculo es: {{perimetroCirculo | number:'1.0-1'}}
+    </p>
+  </div>
+
+  <ion-img src="assets/circulo.jpeg"></ion-img>
+
+</ion-card>
+
+

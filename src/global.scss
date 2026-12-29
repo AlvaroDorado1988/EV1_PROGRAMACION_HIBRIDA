@@ -35,3 +35,42 @@
 /* @import "@ionic/angular/css/palettes/dark.always.css"; */
 /* @import "@ionic/angular/css/palettes/dark.class.css"; */
 @import '@ionic/angular/css/palettes/dark.system.css';
+
+
+ion-content {
+    --background: white;
+}
+
+ion-toolbar {
+    --background: white;
+}
+
+ion-card {
+    --background:white;
+    text-align: center;
+}
+
+ion-button {
+    --color: rgb(139, 133, 133);
+}
+
+ion-button:active{
+    --background: #12A8D0 !important;
+    --color: white;
+}
+
+ion-alert.selectorFiguras {
+      --background: rgb(255, 255, 255);
+}
+
+.selectorFiguras .alert-radio-label {
+    color: rgb(118, 117, 117) !important;
+}
+
+.selectorFiguras .alert-button {
+  color: rgb(118, 117, 117) !important;
+}
+
+.selectorFiguras .alert-button:hover {
+  color: rgb(0, 0, 0) !important;
+}
